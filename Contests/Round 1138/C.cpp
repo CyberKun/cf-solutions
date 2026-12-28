@@ -20,8 +20,22 @@ int main() {
     while (t--) {
         ll n;
         cin >> n;
-        vector<ll> vec(n);
-        for (int i = 0; i < n; i++) cin >> vec[i];
+        string s;
+        cin>>s;
+        if(s.length()%2){
+            cout<<"NO\n";
+        }
+        else{
+            bool psbl=false;
+            for(int i=0;i<n-1;i++){
+                if(s[i]==s[i+1]){
+                    psbl=true;
+                    break;
+                }
+            }
+            if(psbl)cout<<"YES\n";
+            else cout<<"NO\n";
+        }
     }
     return 0;
 }
